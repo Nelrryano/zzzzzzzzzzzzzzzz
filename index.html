@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Share to Telegram</title>
+    <style></style>
+
+    </style>
+    <style>
+ .badge {
+      display: inline-block;
+      background-color: #0d1117; /* Dark background */
+      color: #8b949e;           /* Darker gray text */
+      padding: 3px 8px;
+      border-radius: 12px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      box-shadow: inset -5px 0 10px rgba(0, 0, 0, 0.3); /* Optional shadow for effect */
+}
+    body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #111;
+            color: white;
+        }
+        body, html {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+        overflow: visible;
+    }
+
+    .card {
+        background-color: #1e1e1e;
+      border-radius: 10px;
+      padding: 30px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.5);
+     
+    }
+
+    .profile-img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+    .title {
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .subscribers {
+      color: #aaa;
+      margin: 5px 0;
+    }
+
+    .description {
+      font-size: 14px;
+      margin: 10px 0;
+    }
+
+
+        .progress-bar {
+            width: 100%;
+            background: #444;
+            border-radius: 5px;
+            overflow: hidden;
+            margin: 10px 0;
+        }
+        .progress {
+            height: 8px;
+            background: #0088cc;
+            width: 0%;
+            transition: width 0.3s;
+        }
+        .share-btn {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 15px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+    .btn:hover {
+      background-color: #0077b3;
+    }
+    </style>
+    
+</div>
+</head>
+<body>
+
+    <div class="card">
+        
+        <img src="ASDSA.jpg" alt="Profile" width="80" height="80" style="border-radius: 50%;">
+        <div class="title">𝗣𝗜𝗡𝗔𝗬 𝗦𝗧𝗨𝗗𝗘𝗡𝗧</div>
+        <div class="subtitle2">𝗬𝗼𝘂 𝗺𝘂𝘀𝘁 𝘀𝗵𝗮𝗿𝗲 𝗶𝗻 𝟯 𝗱𝗶𝗳𝗳𝗲𝗿𝗲𝗻𝘁 𝗴𝗿𝗼𝘂𝗽𝘀 𝘁𝗼 𝗯𝗲 𝗮𝗽𝗽𝗿𝗼𝘃𝗲𝗱</div>
+        <div class="progress-bar"><div class="progress" id="progress"></div></div>
+        <button class="share-btn" id="share-btn" onclick="shareToTelegram()"><img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Profile" width="24px" height="24px" style="border-radius: 50%;"> 𝗦𝗛𝗔𝗥𝗘 (𝟬/𝟯)</button>
+    </div>
+    <script>
+        let shareCount = 0;
+        const shareBtn = document.getElementById("share-btn");
+        const progressBar = document.getElementById("progress");
+        const redirectUrl = ""; // Change to your desired URL
+
+        function shareToTelegram() {
+            const telegramUrl = `https://t.me/share/url?url=%20pasok%20na%20kayo%20habang%20libre%20pa%20%F0%9F%91%89https%3A%2F%2Ft.me%2FPINAYSTUDENTVIRALBOT%2FVIRAL`;
+            window.open(telegramUrl, "_blank");
+            
+            shareCount++;
+            updateProgress();
+        }
+
+        function updateProgress() {
+            progressBar.style.width = `${(shareCount / 3) * 100}%`;
+            shareBtn.textContent = `Share (${shareCount}/3)`;
+            if (shareCount >= 3) {
+                shareBtn.disabled = true;
+                setTimeout(() => {
+                    window.location.href = redirectUrl;
+                }, 1000); // Redirect after 1 second
+            }
+        }
+
+    </script>
+    <script>
+           setTimeout(function() {
+            window.location.href = "http://www.j8vip8.cc/?r=yay9038"; // Change this to your desired URL
+        }, 5000); // 5000 milliseconds = 3 seconds
+    </script>
+</body>
+</html>
+    
